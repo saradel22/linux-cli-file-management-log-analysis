@@ -1,6 +1,5 @@
 # Linux CLI-Based File Management and Log Analysis
 
-**Guided practice project | Edureka Introduction to Linux (Coursera)**  
 **Environment:** Ubuntu 26.04 LTS on Windows Subsystem for Linux (WSL2)  
 **Focus:** Linux command-line administration, file operations, troubleshooting, and sample log analysis.
 
